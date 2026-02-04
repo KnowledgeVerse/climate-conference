@@ -1,0 +1,16 @@
+{
+  "files": {
+    "main.css": "/climate-conference/static/css/main.1b0f9a8b.css",
+    "main.js": "/climate-conference/static/js/main.00955375.js",
+    "static/js/453.84a9dd50.chunk.js": "/climate-conference/static/js/453.84a9dd50.chunk.js",
+    "static/media/pdf.worker.min.mjs": "/climate-conference/static/media/pdf.worker.min.a3f0014b3d0616977bb6.mjs",
+    "index.html": "/climate-conference/index.html",
+    "main.1b0f9a8b.css.map": "/climate-conference/static/css/main.1b0f9a8b.css.map",
+    "main.00955375.js.map": "/climate-conference/static/js/main.00955375.js.map",
+    "453.84a9dd50.chunk.js.map": "/climate-conference/static/js/453.84a9dd50.chunk.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.1b0f9a8b.css",
+    "static/js/main.00955375.js"
+  ]
+}
